@@ -1,0 +1,9 @@
+Demo imagery from Unsplash: https://unsplash.com/license
+Mountain lake: https://images.unsplash.com/photo-1470770841072-f978cf4d019e
+Coffee: https://images.unsplash.com/photo-1509042239860-f550ce710b93
+Tokyo: https://images.unsplash.com/photo-1542051841857-5f90071e7989
+Bicycle: https://images.unsplash.com/photo-1511994298241-608e28f14fde
+Mountains: https://images.unsplash.com/photo-1464822759023-fed622ff2c3b
+Pottery: https://images.unsplash.com/photo-1493106641515-6b5631de4bb9
+
+The short demo clips animate these images. See INTER-LICENSE.txt for Inter.
